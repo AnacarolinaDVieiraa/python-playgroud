@@ -30,5 +30,6 @@ idade: int = 17
 altura2: float = 1.65
 estudante2: bool = True
 
+MAX_TENTATIVAS = 3
 def somar(a:int,b:int) -> int:
     return a + b 
